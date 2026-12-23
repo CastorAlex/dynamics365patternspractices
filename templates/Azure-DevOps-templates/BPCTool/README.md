@@ -1,5 +1,7 @@
 # BPCTool - Simplifying Setup of Business Process Catalog Based ADO  Projects
 
+See [fork utilities](bpctool/runner/FORK.md) for guideline export and reviewed catalog updates.
+
 **BPCTool** simplifies the deployment of Microsoft's [Business Process Catalog (BPC)](https://learn.microsoft.com/dynamics365/guidance/business-processes/about-import-catalog-devops) to Azure DevOps. Using Microsoft's quarterly BPC Excel workbooks, it automatically configures the required Azure DevOps process and project structure, including page layouts, teams, areas, backlog levels, and iterations, and then imports catalog content such as Deliverables and Objectives as linked work items.
 
 BPCTool runs as a standalone application with a browser-based interface. Excel remains the source format, while BPCTool handles the deployment workflow: **read the workbooks, preview the planned changes, and apply them through the Azure DevOps REST APIs.**
